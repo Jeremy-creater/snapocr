@@ -23,7 +23,8 @@ htmlcov/
 /tempsnap/
 
 # Claude Code and tdd-guardian files stay local (PRD F21-9)
-/.claude/
+# No trailing slash: .claude may be a symlink to the shared notes repository, and git treats a symlink as a file
+/.claude
 
 # IDE / OS
 .idea/
